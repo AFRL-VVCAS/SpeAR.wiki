@@ -2,7 +2,7 @@ The installation instructions in this section assume a Windows environment.
 
 == Install SpeAR ==
 
-Download SpeAR from https://github.com/lgwagner/SpeAR/releases. Extract the zip file to a location of your choice (e.g., C:\spear_win64_rc20).
+Download SpeAR from https://github.com/AFRL-VVCAS/SpeAR/releases. Extract the zip file to a location of your choice (e.g., C:\spear_win64_rc20).
 
 == Install Z3 and add it to the path ==
 
