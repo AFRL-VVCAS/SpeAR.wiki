@@ -1,0 +1,36 @@
+# [[Introduction]]
+#* Motivation for Spear
+#* Overview of Users Guide/Wiki
+# [[Installation Instructions]]
+#* Install SpeAR
+#* Install Z3 and add it to the path
+#* Install Graphviz and add it to the path (optional)
+#* Set SpeAR Preferences
+# [[Overview of SpeAR ]]
+#* Thermostat Example
+#* Inputs, Outputs, State
+#* Assumptions
+#* Requirements
+#* Properties
+# [[Using SpeAR]]
+#* Import an existing project
+#* Running analysis
+#** Open a file
+#** Running logical entailment analysis
+#** Viewing a counterexample
+#** Running consistency analysis
+#** Running realizability analysis
+#* Creating a new project
+#* Creating a new specification with the SpeAR File Wizard
+# [[Complex Example]]
+# [[Software Engineering Process Inclusion]]
+#* Attributes
+#* Exporting SpeAR Requirements to Excel
+#* Traceability
+# [[Language Description]]
+# [[Analyses]]
+#* [[Logical Entailment]]
+#* [[Logical Consistency]]
+#* [[Realizability]]
+#* [[Traceability]]
+# [[Configuration of SpeAR Preferences]]
